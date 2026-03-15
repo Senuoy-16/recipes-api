@@ -12,6 +12,7 @@ venv/
 # Django
 media/
 staticfiles/
+static/
 
 # Migrations cache
 migrations/__pycache__/
