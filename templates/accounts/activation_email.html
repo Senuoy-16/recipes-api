@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Activate Account</title>
+</head>
+<body>
+    <h2>Welcome!</h2>
+    <p>Please click the button below to activate your account:</p>
+
+    <p>
+        <a href="{{ activation_link }}"
+           style="background-color:#4CAF50;
+                  color:white;
+                  padding:10px 20px;
+                  text-decoration:none;
+                  border-radius:5px;">
+            Activate Account
+        </a>
+    </p>
+
+    <p>If the button doesn't work, copy this link:</p>
+    <p>{{ activation_link }}</p>
+</body>
+</html>
