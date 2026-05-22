@@ -1,3 +1,10 @@
+![Django REST Framework](https://img.shields.io/badge/Django_REST_Framework-A30000?style=for-the-badge&logo=django&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![Gemma 2B](https://img.shields.io/badge/Gemma_2B-4285F4?style=for-the-badge&logo=google&logoColor=white)
+
 # Django Backend Project with AI Moderation
 
 A Django backend API featuring comprehensive authentication, recipe management, and local AI integration for content generation and moderation.
